@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Eng. Mohamed Saeid</title>
+<meta name="description" content="Projects by Mohamed Saeid: a Restaurant Meals REST API in Laravel, and eDentist.ai, his graduation project backend built with a team.">
+<meta property="og:title" content="Projects · Eng. Mohamed Saeid">
+<meta property="og:description" content="A Laravel REST API for a restaurant menu, and a graduation project backend.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="photo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%231e4d3c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='32' fill='%23faf8f3' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-inner shell">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">MS</span>
+      Eng. Mohamed Saeid
+    </a>
+
+    <input class="nav-toggle-input" type="checkbox" id="nav-toggle">
+    <label class="nav-toggle-label" for="nav-toggle">
+      <span class="burger" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </label>
+
+    <nav class="primary-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a class="header-cta" href="contact.html">Hire me</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="shell page-head">
+    <p class="eyebrow">Projects</p>
+    <h1>Two projects,<br> described the way they are</h1>
+    <p class="lead">
+      One is mine and still being built. The other was a team effort at university. I've written
+      both the way I'd explain them in an interview, including what isn't finished yet.
+    </p>
+  </div>
+
+  <section class="section" style="padding-top:0">
+    <div class="shell">
+
+      <article class="project" id="restaurant-api">
+        <div class="project-head">
+          <div>
+            <p class="kicker">01 &middot; Personal project &middot; 2026</p>
+            <h2>Restaurant Meals API</h2>
+          </div>
+          <div class="tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">PHP</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">REST</span>
+            <span class="tag tag-accent">In progress</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div>
+            <p>
+              A REST API for a restaurant's menu, built from scratch in Laravel. A meal can be
+              created, listed, updated and deleted over HTTP, and bad input gets a real error
+              response instead of a broken page. It's the project I use to practise the parts of
+              backend work that a tutorial never makes you do properly.
+            </p>
+
+            <p class="subhead">What's built</p>
+            <ul class="checklist">
+              <li>CRUD endpoints for meals, with the matching HTTP status codes</li>
+              <li>Request validation: a bad body returns 422 with field errors, a missing meal returns 404</li>
+              <li>Tested end to end with real requests in REST Client, not assumed to work</li>
+              <li>Database migrations for the meals table</li>
+            </ul>
+
+            <p class="subhead">Next up</p>
+            <ul class="checklist next">
+              <li>Categories table and the Meal &rarr; Category relationship</li>
+              <li>Authentication, so only an admin can change the menu</li>
+              <li>Automated tests for the endpoints I've already tested by hand</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="code">
+              <div class="code-bar">
+                <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                routes/api.php
+              </div>
+<pre><span class="m">GET</span><span class="p">/api/meals</span><span class="c">list every meal</span>
+<span class="m">POST</span><span class="p">/api/meals</span><span class="c">create a meal</span>
+<span class="m">PUT</span><span class="p">/api/meals/{id}</span><span class="c">update a meal</span>
+<span class="m">DELETE</span><span class="p">/api/meals/{id}</span><span class="c">delete a meal</span></pre>
+            </div>
+
+            <p class="note">
+              The code isn't public yet. I'm cleaning the project up before putting it on GitHub,
+              and I'd rather show it when it's ready than explain why it isn't.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" id="edentist">
+        <div class="project-head">
+          <div>
+            <p class="kicker">02 &middot; Graduation project &middot; Team</p>
+            <h2>eDentist.ai</h2>
+          </div>
+          <div class="tags">
+            <span class="tag">Team project</span>
+            <span class="tag">Laravel</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">2026</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div>
+            <p>
+              Our graduation project: a dental app with an AI component, built by a small team over
+              our final year. I worked on the backend with my teammates, in Laravel, on the API the
+              app uses to store and read its data.
+            </p>
+
+            <p class="subhead">What I worked on</p>
+            <ul class="checklist">
+              <li>Backend features in Laravel, alongside my teammates</li>
+              <li>The API layer the app talks to</li>
+              <li>Writing code that had to fit with other people's, not just run on my machine</li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="note" style="margin-top:0">
+              This was a team project, so I'm keeping the description at team level. The app is
+              ours, not mine, and the parts I'm proudest of are the ones we got working together.
+            </p>
+
+            <p class="subhead">Stack</p>
+            <ul class="checklist">
+              <li>Laravel for the backend and API</li>
+              <li>MySQL for the data</li>
+              <li>An AI component built by the team</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell">
+      <div class="cta">
+        <div>
+          <h2>Ask me about any line of it</h2>
+          <p>If you're hiring or you just want to talk shop, I'd rather walk you through the code
+            than send a list of features.</p>
+        </div>
+        <a class="btn btn-light" href="contact.html">Get in touch <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <span>&copy; 2026 Eng. Mohamed Saeid</span>
+    <span>Menoufia, Egypt &middot; EET</span>
+    <div class="footer-links">
+      <a href="https://www.facebook.com/mohammed.saeid.558403/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/mohammedsaeid_/" target="_blank" rel="noopener">Instagram</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
